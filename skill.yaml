@@ -1,0 +1,6 @@
+name: "livestream_sales"
+title: "直播带货脚本"
+description: "触发词「帮我写带货脚本」。直播带货脚本：按开播暖场、单品讲解（痛点-演示-证据-价格锚点-逼单）、过品节奏、互动留人、收尾复盘写逐段话术与场控配合表，含合规禁用说法。适用于抖音、快手、淘宝直播等电商直播间。"
+category: "Work and knowledge"
+include_in_prompt: true
+version: "0.1.0"
